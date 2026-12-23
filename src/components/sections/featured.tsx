@@ -2,6 +2,7 @@ import { useState } from "react"
 import { ButtonLink } from "@/components/shared/button-link"
 import { HighlightBadge } from "@/components/shared/highlight-badge"
 import { PagerDots } from "@/components/shared/pager-dots"
+import { ProjectLinks } from "@/components/shared/project-links"
 import { Reveal } from "@/components/shared/reveal"
 import { Section } from "@/components/shared/section"
 import { SectionTitle } from "@/components/shared/section-title"
@@ -48,6 +49,7 @@ function Showcase() {
 export function Featured() {
   const t = useT()
   const featuredProject = useFeaturedProject()
+  const [site, ...otherLinks] = featuredProject.links
 
   return (
     <Section id="destaque" tone="purpleRise" className="lg:justify-start lg:pl-[10.25rem]">
@@ -70,10 +72,11 @@ export function Featured() {
             <HighlightBadge className="mt-5">{featuredProject.highlight}</HighlightBadge>
           )}
           <div>
-            <ButtonLink href={featuredProject.links[0]?.href ?? "#projetos"} tone="purple" size="sm" className="mt-6 lg:mt-7">
+            <ButtonLink href={site?.href ?? "#projetos"} tone="purple" size="sm" className="mt-6 lg:mt-7">
               {t.featured.cta}
             </ButtonLink>
           </div>
+          <ProjectLinks links={otherLinks} className="mt-4 lg:justify-start" />
         </div>
       </Reveal>
     </Section>

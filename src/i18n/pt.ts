@@ -108,6 +108,8 @@ export const pt = {
     githubLabel: "Ver meu GitHub",
     githubTitle: "Abrir meu GitHub",
     links: "Links do projeto",
+    videoLabel: "Demonstração em vídeo",
+    closeVideo: "Fechar vídeo",
   },
   carousel: {
     previous: (name: string) => `Tela anterior de ${name}`,
@@ -117,6 +119,7 @@ export const pt = {
     choose: (name: string) => `Escolher tela de ${name}`,
     view: (title: string) => `Ver ${title}`,
     goTo: (title: string) => `Ir para ${title}`,
+    play: (title: string) => `Assistir: ${title}`,
   },
   contact: {
     title: "Entre em Contato!",
@@ -130,8 +133,13 @@ export const pt = {
       summary:
         "Sistema de acionamento de emergências do Corpo de Bombeiros Militar de Campo Verde (MT): o cidadão aciona o socorro pelo celular, com a localização confirmada no mapa, e a guarnição atende e despacha as viaturas por um painel web.",
       highlight: "Troféu de Mérito Estudantil · IFMT 2025",
-      links: ["App mobile", "API", "Painel web", "Demo do painel"],
+      links: ["App mobile", "API", "Painel web", "Ver demo em vídeo"],
       screens: [
+        {
+          title: "Demonstração em vídeo",
+          description: "Do chamado no celular ao despacho da viatura no painel, em 49 segundos. Clique para assistir.",
+          alt: "Capa do vídeo de demonstração do App193",
+        },
         {
           title: "Login do cidadão",
           description: "Acesso ao aplicativo, com cadastro em duas etapas e atalho para ligar 193.",

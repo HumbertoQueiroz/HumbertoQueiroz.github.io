@@ -110,6 +110,8 @@ export const en: Dictionary = {
     githubLabel: "See my GitHub",
     githubTitle: "Open my GitHub",
     links: "Project links",
+    videoLabel: "Video demo",
+    closeVideo: "Close video",
   },
   carousel: {
     previous: (name: string) => `Previous ${name} screen`,
@@ -119,6 +121,7 @@ export const en: Dictionary = {
     choose: (name: string) => `Choose a ${name} screen`,
     view: (title: string) => `View ${title}`,
     goTo: (title: string) => `Go to ${title}`,
+    play: (title: string) => `Watch: ${title}`,
   },
   contact: {
     title: "Get in Touch!",
@@ -132,8 +135,13 @@ export const en: Dictionary = {
       summary:
         "Emergency dispatch system for the Campo Verde (MT) Military Fire Department: citizens call for help from their phone with the location confirmed on a map, and the crew answers and dispatches vehicles from a web dashboard.",
       highlight: "Student Merit Trophy · IFMT 2025",
-      links: ["Mobile app", "API", "Web dashboard", "Dashboard demo"],
+      links: ["Mobile app", "API", "Web dashboard", "Watch video demo"],
       screens: [
+        {
+          title: "Video demo",
+          description: "From the call on the phone to dispatch on the dashboard, in 49 seconds. Click to watch.",
+          alt: "Cover of the App193 demo video",
+        },
         {
           title: "Citizen login",
           description: "App access, with two-step sign-up and a shortcut to call 193.",

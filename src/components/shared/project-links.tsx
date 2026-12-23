@@ -1,6 +1,7 @@
 import { Globe, Play } from "lucide-react"
 import { GithubIcon } from "@/components/icons/brand-icons"
 import { ButtonLink } from "@/components/shared/button-link"
+import { VideoLink } from "@/components/shared/video-dialog"
 import { useT } from "@/i18n/locale"
 import { cn } from "@/lib/utils"
 import type { ProjectLink } from "@/types"
@@ -9,6 +10,7 @@ const LINK_ICON = {
   github: GithubIcon,
   site: Globe,
   demo: Play,
+  video: Play,
 } as const
 
 interface ProjectLinksProps {
@@ -30,10 +32,14 @@ export function ProjectLinks({ links, className }: ProjectLinksProps) {
     <ul className={cn("flex flex-wrap items-center justify-center gap-2", className)} aria-label={t.projects.links}>
       {links.map(({ label, href, kind }) => (
         <li key={href}>
-          <ButtonLink href={href} tone="glass" size="xs">
-            <Icon kind={kind} />
-            {label}
-          </ButtonLink>
+          {kind === "video" ? (
+            <VideoLink src={href} label={label} />
+          ) : (
+            <ButtonLink href={href} tone="glass" size="xs">
+              <Icon kind={kind} />
+              {label}
+            </ButtonLink>
+          )}
         </li>
       ))}
     </ul>

@@ -22,14 +22,17 @@ export interface ProjectScreen {
   alt: string
   title: string
   description: string
-  /** Telas de celular são altas e estreitas; as de painel/web são largas. */
-  orientation: "landscape" | "portrait"
+  /** Telas de celular são altas e estreitas; as de painel/web são largas; vídeo é 16:9. */
+  orientation: "landscape" | "portrait" | "video"
+  /** Endereço do .mp4, quando o item da galeria é um vídeo (`src` é a capa). */
+  video?: string
 }
 
 export interface ProjectLink {
   label: string
   href: string
-  kind: "github" | "site" | "demo"
+  /** `video` abre o player na própria página; os demais abrem o endereço. */
+  kind: "github" | "site" | "demo" | "video"
 }
 
 export interface Project {

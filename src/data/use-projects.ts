@@ -1,11 +1,14 @@
 import { useMemo } from "react"
-import { projectBases } from "@/data/projects"
-import { useT } from "@/i18n/locale"
+import { projectBases, type ProjectId } from "@/data/projects"
+import { useLocale } from "@/i18n/locale"
 import type { Project } from "@/types"
 
-/** Projetos já com os textos do idioma atual. */
-export function useProjects(): Project[] {
-  const t = useT()
+/** Projeto da seção "Destaque" (o que está em desenvolvimento agora). Fica fora de "Meus Projetos" para não se repetir. */
+const FEATURED_ID: ProjectId = "meu-vestir"
+
+/** Todos os projetos, já com os textos do idioma atual. */
+function useAllProjects(): Project[] {
+  const { locale, t } = useLocale()
 
   return useMemo(
     () =>
@@ -17,15 +20,28 @@ export function useProjects(): Project[] {
           stack: base.stack,
           summary: text.summary,
           highlight: "highlight" in text ? text.highlight : undefined,
-          links: base.links.map((link, index) => ({ ...link, label: text.links[index] })),
-          screens: base.screens.map((screen, index) => ({ ...screen, ...text.screens[index] })),
+          links: base.links.map((link, index) => ({
+            ...link,
+            href: link.href.replace("{locale}", locale),
+            label: text.links[index],
+          })),
+          screens: base.screens.map((screen, index) => ({
+            ...screen,
+            src: screen.src.replace("{locale}", locale),
+            video: screen.video?.replace("{locale}", locale),
+            ...text.screens[index],
+          })),
         }
       }),
-    [t],
+    [locale, t],
   )
 }
 
-/** Projeto exibido na seção "Destaque" (o que está em desenvolvimento agora). */
+/** Projetos da seção "Meus Projetos": todos, menos o do Destaque. */
+export function useProjects() {
+  return useAllProjects().filter((project) => project.id !== FEATURED_ID)
+}
+
 export function useFeaturedProject() {
-  return useProjects().find((project) => project.id === "meu-vestir")!
+  return useAllProjects().find((project) => project.id === FEATURED_ID)!
 }

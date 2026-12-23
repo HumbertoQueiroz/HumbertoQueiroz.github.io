@@ -24,10 +24,10 @@ interface ProjectBase {
   name: string
   stack: string[]
   links: Pick<ProjectLink, "href" | "kind">[]
-  screens: Pick<ProjectScreen, "src" | "orientation">[]
+  screens: Pick<ProjectScreen, "src" | "orientation" | "video">[]
 }
 
-/** Na ordem da página. O Meu Vestir fecha a lista porque a seção Destaque, logo acima, já é dele. */
+/** Na ordem da página. O Meu Vestir aparece só na seção Destaque (ver use-projects.ts). */
 export const projectBases: ProjectBase[] = [
   {
     id: "app193",
@@ -37,9 +37,11 @@ export const projectBases: ProjectBase[] = [
       { href: `${GITHUB}/APP-CBM-CAMPO-VERDE`, kind: "github" },
       { href: `${GITHUB}/APPCBM-BackEnd`, kind: "github" },
       { href: `${GITHUB}/AppCbmWeb`, kind: "github" },
-      { href: "https://app-cbm-web.vercel.app", kind: "demo" },
+      // Um arquivo por idioma: useProjects troca {locale} por "pt" ou "en"
+      { href: "/videos/demo-app193-{locale}.mp4", kind: "video" },
     ],
     screens: [
+      { src: "/videos/demo-app193-{locale}.jpg", video: "/videos/demo-app193-{locale}.mp4", orientation: "video" },
       { src: app193Login, orientation: "portrait" },
       { src: app193Emergencias, orientation: "portrait" },
       { src: app193Localizacao, orientation: "portrait" },
