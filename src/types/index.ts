@@ -36,7 +36,7 @@ export interface Project {
   id: string
   name: string
   summary: string
-  /** Reconhecimento ou destaque curto, exibido junto às telas. */
+  /** Reconhecimento ou destaque curto, exibido no bloco do projeto. */
   highlight?: string
   stack: string[]
   links: ProjectLink[]

@@ -29,25 +29,3 @@ export function useProjects(): Project[] {
 export function useFeaturedProject() {
   return useProjects().find((project) => project.id === "meu-vestir")!
 }
-
-/** Telas de todos os projetos, já com os dados do projeto, para o carrossel. */
-export function useGallery() {
-  const projects = useProjects()
-
-  return useMemo(
-    () =>
-      projects.flatMap((project) =>
-        project.screens.map((screen) => ({
-          ...screen,
-          projectName: project.name,
-          highlight: project.highlight,
-          stack: project.stack,
-          links: project.links,
-        })),
-      ),
-    [projects],
-  )
-}
-
-/** Quantidade de telas no carrossel (igual em todos os idiomas). */
-export const GALLERY_SIZE = projectBases.reduce((total, base) => total + base.screens.length, 0)

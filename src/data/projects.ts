@@ -27,6 +27,7 @@ interface ProjectBase {
   screens: Pick<ProjectScreen, "src" | "orientation">[]
 }
 
+/** Na ordem da página. O Meu Vestir fecha a lista porque a seção Destaque, logo acima, já é dele. */
 export const projectBases: ProjectBase[] = [
   {
     id: "app193",
@@ -47,6 +48,17 @@ export const projectBases: ProjectBase[] = [
     ],
   },
   {
+    id: "peculium",
+    name: "Peculium",
+    stack: ["React", "TypeScript", "Tailwind CSS", "Fastify", "Prisma", "PostgreSQL", "Zod", "Vitest", "PWA"],
+    links: [{ href: "https://controle-financeiro-rouge-five.vercel.app", kind: "site" }],
+    screens: [
+      { src: peculiumPainel, orientation: "portrait" },
+      { src: peculiumFatura, orientation: "portrait" },
+      { src: peculiumRateio, orientation: "portrait" },
+    ],
+  },
+  {
     id: "meu-vestir",
     name: "Meu Vestir",
     stack: ["React", "TypeScript", "Fastify", "Prisma", "PostgreSQL", "Zod", "Jest"],
@@ -59,17 +71,6 @@ export const projectBases: ProjectBase[] = [
       { src: avatarScreen, orientation: "landscape" },
       { src: piecesScreen, orientation: "landscape" },
       { src: lookScreen, orientation: "landscape" },
-    ],
-  },
-  {
-    id: "peculium",
-    name: "Peculium",
-    stack: ["React", "TypeScript", "Tailwind CSS", "Fastify", "Prisma", "PostgreSQL", "Zod", "Vitest", "PWA"],
-    links: [{ href: "https://controle-financeiro-rouge-five.vercel.app", kind: "site" }],
-    screens: [
-      { src: peculiumPainel, orientation: "portrait" },
-      { src: peculiumFatura, orientation: "portrait" },
-      { src: peculiumRateio, orientation: "portrait" },
     ],
   },
 ]
