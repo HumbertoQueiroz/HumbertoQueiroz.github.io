@@ -105,7 +105,7 @@ export function ScreensCarousel() {
                   transform: `translate(calc(-50% + ${offset} * var(--gap)), -50%) scale(${FAN_SCALE[Math.min(distance, 2)]})`,
                 }}
                 className={cn(
-                  "absolute top-1/2 left-1/2 block rounded-[1rem] border border-[#d9ccff]/70 bg-white p-[0.35rem] shadow-2xl shadow-black/50 transition-[transform,opacity,filter] duration-500 ease-out lg:p-[0.5rem]",
+                  "absolute top-1/2 left-1/2 block overflow-hidden rounded-[1rem] border border-[#d9ccff]/40 shadow-2xl shadow-black/50 transition-[transform,opacity,filter] duration-500 ease-out",
                   CARD_WIDTH[screen.orientation],
                   distance === 0 ? "cursor-default" : "hover:brightness-110",
                   isHidden && "pointer-events-none opacity-0",
@@ -117,7 +117,7 @@ export function ScreensCarousel() {
                   alt={screen.alt}
                   loading="lazy"
                   draggable={false}
-                  className={cn("w-full rounded-[0.6rem] object-cover object-top", CARD_ASPECT[screen.orientation])}
+                  className={cn("w-full object-cover object-top", CARD_ASPECT[screen.orientation])}
                 />
               </button>
             )
@@ -132,6 +132,7 @@ export function ScreensCarousel() {
           <span className="font-semibold">{current.title}</span>
         </p>
         <p className="max-w-lg px-6 text-sm text-brand-cream/80 lg:text-[0.85rem]">{current.description}</p>
+        <p className="max-w-2xl px-6 font-mono text-xs text-brand-cream/70">{current.stack.join(" · ")}</p>
         {current.highlight && <HighlightBadge className="text-xs">{current.highlight}</HighlightBadge>}
         <ProjectLinks links={current.links} />
       </div>

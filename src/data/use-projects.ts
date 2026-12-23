@@ -16,7 +16,7 @@ export function useProjects(): Project[] {
           name: base.name,
           stack: base.stack,
           summary: text.summary,
-          highlight: text.highlight,
+          highlight: "highlight" in text ? text.highlight : undefined,
           links: base.links.map((link, index) => ({ ...link, label: text.links[index] })),
           screens: base.screens.map((screen, index) => ({ ...screen, ...text.screens[index] })),
         }
@@ -41,6 +41,7 @@ export function useGallery() {
           ...screen,
           projectName: project.name,
           highlight: project.highlight,
+          stack: project.stack,
           links: project.links,
         })),
       ),

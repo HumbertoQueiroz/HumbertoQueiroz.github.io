@@ -81,7 +81,11 @@ export const pt = {
         place: "Universidade de Cuiabá",
       },
     ],
-    award: "Troféu de Mérito Estudantil · IFMT 2025, pelo App193",
+    awardsList: "Prêmios",
+    awards: [
+      "3º lugar na Batalha das Startups 2026 (Record News), com a equipe do Meu Vestir",
+      "Troféu de Mérito Estudantil · IFMT 2025, pelo App193",
+    ],
     certificates: "Certificados",
     certificateItems: [
       "Rocketseat: NLW Expert (React), 2024",
@@ -148,12 +152,17 @@ export const pt = {
           description: "Número de vítimas, condição, endereço por geocodificação e descrição.",
           alt: "Tela do App193 com os dados da ocorrência",
         },
+        {
+          title: "Painel da guarnição",
+          description: "Ocorrências por prioridade, despacho de viaturas, indicadores e trilha de auditoria.",
+          alt: "Painel web do App193 com a lista de ocorrências abertas",
+        },
       ],
     },
     "meu-vestir": {
-      summary: "Provador digital inclusivo: a cliente envia uma foto, a IA cria o avatar e ela prova looks combinando até 3 peças.",
-      highlight: "Quartas de final da Batalha das Startups (Record News)",
-      links: ["Site", "Demonstração", "Batalha das Startups"],
+      summary: "Provador digital inclusivo para lojas de moda: a cliente envia uma foto, a IA cria o avatar e ela prova looks combinando até 3 peças.",
+      highlight: "3º lugar na Batalha das Startups 2026 (Record News)",
+      links: ["Site", "Demonstração", "Notícia do 3º lugar"],
       screens: [
         {
           title: "Criação do avatar",
@@ -169,6 +178,28 @@ export const pt = {
           title: "Look montado",
           description: "Resultado do provador, com opção de provar outra peça ou escolher o look.",
           alt: "Tela do Meu Vestir mostrando o look montado no avatar",
+        },
+      ],
+    },
+    peculium: {
+      summary:
+        "Controle financeiro pessoal e da família: importa a fatura do cartão, separa o que é de outra pessoa e mostra quem paga quem no fim do mês.",
+      links: ["Abrir o Peculium"],
+      screens: [
+        {
+          title: "O mês em uma tela",
+          description: "Finanças pessoais e da família: o que já entrou e saiu, o que é só seu e o que ainda está previsto.",
+          alt: "Tela inicial do Peculium com os saldos do mês",
+        },
+        {
+          title: "Fatura do cartão",
+          description: "Importa CSV ou OFX sem duplicar lançamentos e transforma o gasto de outra pessoa em conta a receber.",
+          alt: "Tela do Peculium com a fatura do cartão dividida por pessoa e categoria",
+        },
+        {
+          title: "Divisão entre amigos",
+          description: "Cada um lança o que pagou e o sistema compensa tudo e mostra quem paga quem.",
+          alt: "Tela do Peculium com o fechamento do mês de um grupo",
         },
       ],
     },

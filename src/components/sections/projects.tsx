@@ -11,7 +11,7 @@ export function Projects() {
   const t = useT()
 
   return (
-    <Section id="projetos" tone="purpleSide" className="py-14 lg:py-[2.5rem]">
+    <Section id="projetos" tone="purpleSide" className="pt-14 pb-32 md:pb-14 lg:py-[2.5rem]">
       <SmartLink
         href={githubUrl}
         aria-label={t.projects.githubLabel} title={t.projects.githubTitle}

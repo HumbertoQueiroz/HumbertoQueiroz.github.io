@@ -15,7 +15,7 @@ O layout foi desenhado no Figma e implementado com foco em fidelidade visual e e
 
 ## Seções
 
-Início, Perfil pessoal, Destaque (Meu Vestir), Meus Projetos (carrossel em leque com App193 e Meu Vestir) e Contato.
+Início, Perfil pessoal, Destaque (Meu Vestir), Meus Projetos (carrossel em leque com App193, Meu Vestir e Peculium) e Contato.
 
 ## Como rodar
 

@@ -28,10 +28,14 @@ export function Education() {
           ))}
         </ul>
 
-        <p className="mt-5 inline-block max-w-full rounded-2xl bg-white/10 px-4 py-1.5 text-sm leading-snug text-brand-cream ring-1 ring-white/20 lg:text-base">
-          <Trophy aria-hidden="true" className="mr-2 inline size-4 -translate-y-px align-middle" />
-          {trajectory.award}
-        </p>
+        <ul className="mt-5 flex flex-wrap justify-center gap-3" aria-label={trajectory.awardsList}>
+          {trajectory.awards.map((award) => (
+            <li key={award} className="max-w-full rounded-2xl bg-white/10 px-4 py-1.5 text-sm leading-snug text-brand-cream ring-1 ring-white/20 lg:text-base">
+              <Trophy aria-hidden="true" className="mr-2 inline size-4 -translate-y-px align-middle" />
+              {award}
+            </li>
+          ))}
+        </ul>
 
         <div className="mt-6 rounded-3xl border border-white/10 bg-black/25 px-6 py-5 text-left backdrop-blur-sm lg:px-8 lg:py-6">
           <h3 className="text-sm font-semibold tracking-wide text-brand-cream/70 uppercase">{trajectory.certificates}</h3>

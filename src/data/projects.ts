@@ -2,14 +2,18 @@ import app193Emergencias from "@/assets/app193-emergencias.jpg"
 import app193Localizacao from "@/assets/app193-localizacao.jpg"
 import app193Login from "@/assets/app193-login.jpg"
 import app193Ocorrencia from "@/assets/app193-ocorrencia.jpg"
+import app193Painel from "@/assets/app193-painel.jpg"
 import avatarScreen from "@/assets/meu-vestir-avatar.png"
 import lookScreen from "@/assets/meu-vestir-look.png"
 import piecesScreen from "@/assets/meu-vestir-pecas.png"
+import peculiumFatura from "@/assets/peculium-fatura.jpg"
+import peculiumPainel from "@/assets/peculium-painel.jpg"
+import peculiumRateio from "@/assets/peculium-rateio.jpg"
 import type { ProjectLink, ProjectScreen } from "@/types"
 
 const GITHUB = "https://github.com/HumbertoQueiroz"
 
-export type ProjectId = "app193" | "meu-vestir"
+export type ProjectId = "app193" | "meu-vestir" | "peculium"
 
 /**
  * Parte do projeto que não depende do idioma: imagens, links e tecnologias.
@@ -39,6 +43,7 @@ export const projectBases: ProjectBase[] = [
       { src: app193Emergencias, orientation: "portrait" },
       { src: app193Localizacao, orientation: "portrait" },
       { src: app193Ocorrencia, orientation: "portrait" },
+      { src: app193Painel, orientation: "landscape" },
     ],
   },
   {
@@ -48,12 +53,23 @@ export const projectBases: ProjectBase[] = [
     links: [
       { href: "https://www.meuvestir.com.br", kind: "site" },
       { href: "https://www.meuvestir.com.br/demo", kind: "demo" },
-      { href: "https://batalhadasstartups.com.br/startups/neurofin/", kind: "site" },
+      { href: "https://batalhadasstartups.com.br/meu-vestir-conquista-terceiro-lugar-na-quarta-temporada-do-batalha-das-startups/", kind: "site" },
     ],
     screens: [
       { src: avatarScreen, orientation: "landscape" },
       { src: piecesScreen, orientation: "landscape" },
       { src: lookScreen, orientation: "landscape" },
+    ],
+  },
+  {
+    id: "peculium",
+    name: "Peculium",
+    stack: ["React", "TypeScript", "Tailwind CSS", "Fastify", "Prisma", "PostgreSQL", "Zod", "Vitest", "PWA"],
+    links: [{ href: "https://controle-financeiro-rouge-five.vercel.app", kind: "site" }],
+    screens: [
+      { src: peculiumPainel, orientation: "portrait" },
+      { src: peculiumFatura, orientation: "portrait" },
+      { src: peculiumRateio, orientation: "portrait" },
     ],
   },
 ]

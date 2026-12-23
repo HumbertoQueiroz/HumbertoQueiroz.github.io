@@ -83,7 +83,11 @@ export const en: Dictionary = {
         place: "Universidade de Cuiabá",
       },
     ],
-    award: "Student Merit Trophy · IFMT 2025, for App193",
+    awardsList: "Awards",
+    awards: [
+      "3rd place at Batalha das Startups 2026 (Record News), with the Meu Vestir team",
+      "Student Merit Trophy · IFMT 2025, for App193",
+    ],
     certificates: "Certificates",
     certificateItems: [
       "Rocketseat: NLW Expert (React), 2024",
@@ -150,12 +154,17 @@ export const en: Dictionary = {
           description: "Number of victims, condition, geocoded address and description.",
           alt: "App193 screen with the incident details",
         },
+        {
+          title: "Crew dashboard",
+          description: "Incidents by priority, vehicle dispatch, metrics and an audit trail.",
+          alt: "App193 web dashboard with the list of open incidents",
+        },
       ],
     },
     "meu-vestir": {
-      summary: "Inclusive digital fitting room: the customer uploads a photo, AI creates the avatar and she tries on looks by combining up to 3 pieces.",
-      highlight: "Quarter-finals of Batalha das Startups (Record News)",
-      links: ["Website", "Demo", "Batalha das Startups"],
+      summary: "Inclusive digital fitting room for fashion stores: the customer uploads a photo, AI creates the avatar and she tries on looks by combining up to 3 pieces.",
+      highlight: "3rd place at Batalha das Startups 2026 (Record News)",
+      links: ["Website", "Demo", "3rd place news"],
       screens: [
         {
           title: "Avatar creation",
@@ -171,6 +180,28 @@ export const en: Dictionary = {
           title: "Finished look",
           description: "Fitting room result, with the option to try another piece or pick the look.",
           alt: "Meu Vestir screen showing the finished look on the avatar",
+        },
+      ],
+    },
+    peculium: {
+      summary:
+        "Personal and family finance: it imports the card statement, separates what belongs to someone else and shows who owes whom at the end of the month.",
+      links: ["Open Peculium"],
+      screens: [
+        {
+          title: "The month on one screen",
+          description: "Personal and family finance: what has come in and gone out, what is only yours and what is still expected.",
+          alt: "Peculium home screen with the month's balances",
+        },
+        {
+          title: "Card statement",
+          description: "Imports CSV or OFX without duplicating entries and turns someone else's purchase into a receivable.",
+          alt: "Peculium screen with the card statement split by person and category",
+        },
+        {
+          title: "Splitting with friends",
+          description: "Everyone logs what they paid; the system nets it all out and shows who owes whom.",
+          alt: "Peculium screen with a group's monthly settlement",
         },
       ],
     },
