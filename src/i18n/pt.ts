@@ -83,7 +83,7 @@ export const pt = {
     ],
     awardsList: "Prêmios",
     awards: [
-      "3º lugar na Batalha das Startups 2026 (Record News), com a equipe do Meu Vestir",
+      "3º lugar na Batalha das Startups 2026 (Record News), com o projeto Meu Vestir",
       "Troféu de Mérito Estudantil · IFMT 2025, pelo App193",
     ],
     certificates: "Certificados",

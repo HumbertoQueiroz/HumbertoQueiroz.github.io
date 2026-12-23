@@ -85,7 +85,7 @@ export const en: Dictionary = {
     ],
     awardsList: "Awards",
     awards: [
-      "3rd place at Batalha das Startups 2026 (Record News), with the Meu Vestir team",
+      "3rd place at Batalha das Startups 2026 (Record News), with the Meu Vestir project",
       "Student Merit Trophy · IFMT 2025, for App193",
     ],
     certificates: "Certificates",
